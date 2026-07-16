@@ -1,0 +1,241 @@
+/* fonts */ 
+
+
+@font-face {
+  font-family: 'DM Mono';
+  src: url('../assets/fonts/dm-mono/DMMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'DM Mono';
+  src: url('../assets/fonts/dm-mono/DMMono-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('../assets/fonts/dm-sans/DMSans-VariableFont_opsz\,wght.ttf') format('truetype');
+  font-weight: 400 600;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../assets/fonts/fraunces/Fraunces-Italic-VariableFont_SOFT\,WONK\,opsz\,wght.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../assets/fonts/fraunces/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf') format('truetype');
+  font-weight: 400;
+  font-weight: normal;
+}
+
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400; 
+}
+
+h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400; 
+    font-style: italic;
+}
+
+code {
+    font-family: 'DM Mono', monospace;
+    font-weight: 500; 
+}
+
+.info-card-icon {
+  background: grey;
+}
+
+
+/* Resets */ 
+
+body {
+  margin: 0;
+}
+
+/* =================
+Typography 
+================== */ 
+
+/* Buttons */ 
+
+
+/* =================
+General Layout 
+================== */ 
+
+@media (min-width: 500px) {
+  body {
+    display: grid;
+    grid-template-columns: auto auto;
+  }
+}
+
+
+/* Navigation */ 
+
+
+/* Footer */ 
+.attribution {
+  grid-column: 1 / 3;
+}
+
+
+
+/* Sidebar */ 
+.sidebar {
+  border-right: 1px solid grey;
+}
+
+/* Sidebar Header */ 
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid grey;
+}
+
+
+/* Navigation */ 
+
+.nav-menu-close-btn {
+  display: none;
+}
+
+/* .nav-menu-btn {
+  margin-left: auto;
+} */
+
+@media (min-width: 500px) {
+  .nav-menu-btn {
+    display: none;
+  }
+}
+
+/* Sidebar Temperature Card */ 
+
+
+
+/* Sidebar Footer */ 
+.sidebar-footer {
+  border-top: 1px dashed grey;
+}
+
+
+/* Main Content Header */ 
+.main-header {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-buttons {
+  margin: 0 auto;
+}
+
+@media (min-width: 500px) {
+  .main-header {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .header-buttons {
+    margin-left: auto;
+    margin-right: 0;
+  }
+}
+
+
+
+
+/* Main Content Booking Cards */ 
+.booking-cards {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+}
+
+@media (min-width: 525px) {
+  .booking-cards {
+    flex-direction: row;
+  }
+}
+
+.booking-card-header {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: space-between;
+}
+
+.booking-card-header-small {
+  text-align: right;
+}
+
+.host-card-img {
+  margin-left: auto;
+}
+
+.booking-card-name {
+  display: block;
+}
+
+.dates {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (min-width: 500px) {
+  .dates {
+    justify-content: center;
+    gap: 1em;
+  }
+}
+
+.col {
+  text-align: center;
+}
+
+.receipt-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+.receipt-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+/* Main Content Info Section */ 
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 525px) {
+  .info {
+    flex-direction: row;
+  }
+}
+
+.info-card-header {
+  display: flex;
+}
+
+.info-card-number {
+  margin-left: auto;
+}
+
+.wifi-detail {
+  display: flex;
+  align-items: center;
+}

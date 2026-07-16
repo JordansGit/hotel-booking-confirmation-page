@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./css/style.css">
 
   <title>Frontend Mentor | Hotel booking confirmation page</title>
 
@@ -15,106 +16,206 @@
   </style>
 </head>
 <body>
-
+    
   <!-- Sidebar starts -->
+  <aside class="sidebar">
+    <header class="sidebar-header">
+      <img class="logo-img" src="./assets/images/logo.svg">
+      <!-- <p class="logo-text">Maison Soleil</p> 
+       I think this is to be displayed if logo-img doesn't load up 
+       --> 
+      <img class="nav-menu-btn nav-menu-open-btn" src="./assets/images/icon-menu.svg">
+      <img class="nav-menu-btn nav-menu-close-btn" src="./assets/images/icon-close.svg">
+    </header>
+    
+    <!-- Guest navigation -->
+    <nav>
+      <ul>
+        <li class="nav-item">
+          <img class="nav-icon" src="./assets/images/icon-bed.svg">
+          Your stay
+          <span>1</span>
+        </li>
+        <li class="nav-item">
+          <img class="nav-icon" src="./assets/images/icon-house.svg">
+          The house
+        </li>
+        <li class="nav-item">
+          <img class="nav-icon" src="./assets/images/icon-pin.svg">
+          Around town
+        </li>
+        <li class="nav-item">
+          <img class="nav-icon" src="./assets/images/icon-breakfast-outline.svg">
+          Breakfast
+        </li>
+        <li class="nav-item">
+          <img class="nav-icon" src="./assets/images/icon-mail.svg">
+          Messages
+        </li>
+      </ul>
+    </nav>
 
-  Maison Soleil
+    <!-- Local weather -->
+    <article class="temp-card">
+      <p class="temp-card-location">Today in Cassis</p>
+      <p class="temp-card-temp">27°</p>
+      <p class="temp-card-description">Sunny · light breeze</p>
+    </article>
 
-  <!-- Guest navigation -->
-  Your stay
-  1
-  The house
-  Around town
-  Breakfast
-  Messages
-
-  <!-- Local weather -->
-  Today in Cassis
-  27°
-  Sunny · light breeze
-
-  Est. 1987
-  Maison Soleil · 12 Rue des Oliviers · Cassis
-  © 2026 Maison Soleil
-
+    <footer class="sidebar-footer">
+      <p class="footer-text">Est. 1987</p>
+      <p class="footer-text">Maison Soleil · 12 Rue des Oliviers · Cassis</p>
+      <p class="footer-text">© 2026 Maison Soleil</p>
+    </footer>
+  </aside>
   <!-- Sidebar ends -->
 
   <!-- Main content starts -->
+  <main>
+    <header class="main-header">
+      <div class="header-text">
+        <p class="header-status">Booking · Confirmed</p>
+        <h1 class="header-welcome-message">Bienvenue, Lucia.</h1>
+      </div>
 
-  Booking · Confirmed
-  Bienvenue, Lucia.
+      <div class="header-buttons">
+        <button class="header-btn">Print receipt</button>
+        <button class="header-btn btn-dark">Add to calendar</button>
+      </div>
+    </header>
 
-  Print receipt
-  Add to calendar
+    <!-- Booking cards start -->
+    <section class="booking-cards">
+      <!-- Receipt card -->
+      <article class="booking-card">
+        <div class="booking-card-header">
+          <p class="booking-card-title">Receipt</p>
+          <p class="">№ MS-2026</p>
+          <p class=booking-card-header-small">0421-AH</p>
+          <p class="booking-card-header-small">Your stay</p>
+        </div>
 
-  <!-- Booking cards start -->
+        <div class="dates">
+          <div class="col">
+            <p class="date-name">Check in</p>
+            <p class="date-large">25 Apr</p>
+            <p class="date-small">Saturday · 15:00</p>
+          </div>
+          <div class="col">
+            <p class="date-name">Check out</p>
+            <p class="date-large">29 Apr</p>
+            <p class="date-small">Wednesday · 11:00</p>
+          </div>
+        </div>
 
-  <!-- Receipt card -->
-  Receipt
-  № MS-2026
-  0421-AH
+        <div class="receipt-items-list">
+          <div class="receipt-item">
+            <p class="receipt-item-name">Room · La Garrigue · 4 nights</p>
+            <p class="receipt-item-cost">€ 620.00</p>
+          </div>
+          <div class="receipt-item">
+            <p class="receipt-item-name">Breakfast · 2 guests</p>
+            <p class="receipt-item-cost">€ 96.00</p>
+          </div>
+          <div class="receipt-item">
+            <p class="receipt-item-name">Tourist tax</p>
+            <p class="receipt-item-cost">€ 14.40</p>
+          </div>
+          <div class="receipt-item receipt-total-cost">
+            <p class="receipt-total-text">Total paid</p>
+            <p class="receipt-total-value">€ 730.40</p>
+          </div>
+        </div>
 
-  Your stay
+        <div class="receipt-footer">
+          <p class="receipt-footer-text">Paid · Wise · GBP</p>
+          <!-- Barcode image -->
+          <img class="barcode-img" src="./assets/images/icon-barcode.svg">
+        </div>
+      </article>
 
-  Check in
-  25 Apr
-  Saturday · 15:00
+      <!-- Note from host card -->
+      <article class="booking-card">
+        <div class="booking-card-header">
+          <p class="booking-card-title">Welcome Card</p>
+          <img class="host-card-img" src="./assets/images/icon-sun.svg">
+        </div>
+        <div class="booking-card-main-content"">
+          <p class="">A note from your host, <span class="booking-card-name">Margaux.</span></p>
+          <p class="">
+            We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.
+          </p>
+        </div>
+        <div class="booking-card-footer">
+          <p class="">Room</p>
+          <p class="">La Garrigue</p>
+        </div>
+      </article>
+    </section>
+    <!-- Booking cards end -->
 
-  Check out
-  29 Apr
-  Wednesday · 11:00
+    <!-- Guest info row starts -->
+    <section class="info">
+      <!-- Arrival -->
+      <article class="info-card">
+        <div class="info-card-header">
+          <div class="info-card-icon">
+            <img class="info-card-icon-wifi" src="./assets/images/icon-key.svg">
+          </div>
+          <p class="info-card-title">Arrival</p>
+          <p class="info-card-number">01</p>
+        </div>
+    
+        <p class="info-card-text-large">Check-in from 15:00</p>
+        <p class="info-card-text-small">Sat, 25 April</p>
+        <p class="info-card-description">
+          Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.
+        </p>
+      </article>
 
-  Room · La Garrigue · 4 nights
-  € 620.00
-  Breakfast · 2 guests
-  € 96.00
-  Tourist tax
-  € 14.40
+      <!-- Wifi -->
+      <article class="info-card">
+        <div class="info-card-header">
+          <div class="info-card-icon">
+            <img class="info-card-icon-wifi" src="./assets/images/icon-wifi.svg">
+          </div>
+          <p class="info-card-title">Wifi</p>
+          <p class="info-card-number">02</p>
+        </div>
+        <p class="info-card-text-large">Le Soleil · Guest</p>
+        <p class="info-card-text-small">Password below</p>
+        <div class="info-card-wifi-details">
+          <div class="wifi-detail">
+            <p class="wifi-detail-name">Network</p>
+            <span class="wifi-detail-value">Le Soleil · Guest</span>
+          </div>
+          <div class="wifi-detail">
+            <p class="wifi-detail-name">Password</p>
+            <span class="wifi-detail-value">soleil-2026</span>
+            <button class="wifi-detail-copy-button">Copy</button>
+          </div>
+        </div>
+      </article>
 
-  Total paid
-  € 730.40
-
-  Paid · Wise · GBP
-  <!-- Barcode image -->
-
-  <!-- Note from host card -->
-  Welcome
-  A note from your host, Margaux.
-  We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.
-  Room
-  La Garrigue
-
-  <!-- Booking cards end -->
-
-  <!-- Guest info row starts -->
-
-  <!-- Arrival -->
-  Arrival
-  01
-  Check-in from 15:00
-  Sat, 25 April
-  Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.
-
-  <!-- Wifi -->
-  Wifi
-  02
-  Le Soleil · Guest
-  Password below
-  Network
-  Le Soleil · Guest
-  Password
-  soleil-2026
-  Copy
-
-  <!-- Breakfast -->
-  Breakfast
-  03
-  Served 8 - 10:30
-  On the terrace
-  Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.
-
-  <!-- Guest info row ends -->
-
+      <!-- Breakfast -->
+      <article class="info-card">
+        <div class="info-card-header">
+          <div class="info-card-icon">
+            <img class="info-card-icon-wifi" src="./assets/images/icon-breakfast.svg">
+          </div>
+          <p class="info-card-title">Breakfast</p>
+          <p class="info-card-number">03</p>
+        </div>
+    
+        <p class="info-card-text-large">Served 8 - 10:30</p>
+        <p class="info-card-text-small">On the terrace</p>
+        <p class="info-card-description">
+          Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.
+        </p>
+      </article>
+    </section> 
+    <!-- Guest info row ends -->
+  </main>
   <!-- Main content ends -->
 
   <footer class="attribution">
@@ -123,3 +224,13 @@
   </footer>
 </body>
 </html>
+
+<!-- 
+images remaining: 
+icon-weather - bg img for sidebar weather card.
+
+icon-sparkle - desktop only -> surrounding text below booking cards w/ "hover to fan" 
+illustration-sun -> desktop only -> hover state on booking cards 
+
+
+-->
